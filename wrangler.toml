@@ -1,0 +1,11 @@
+name = "replace-worker-name"
+main = "worker.mjs"
+compatibility_date = "2025-04-01"
+
+[vars]
+BUSINESS = "replace-business"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "replace-database-name"
+database_id = "replace-database-id"

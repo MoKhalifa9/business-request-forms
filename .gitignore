@@ -1,0 +1,9 @@
+.env*
+!.env.example
+.dev.vars*
+.local/
+.wrangler/
+.env
+wrangler.demo.toml
+.DS_Store
+outbox-test-*/

@@ -1,0 +1,12 @@
+CREATE TABLE IF NOT EXISTS submissions (
+  id INTEGER PRIMARY KEY,
+  created TEXT NOT NULL,
+  payload TEXT NOT NULL,
+  sent INTEGER NOT NULL DEFAULT 0
+);
+CREATE TABLE IF NOT EXISTS limits (
+  bucket TEXT PRIMARY KEY,
+  expires INTEGER NOT NULL,
+  hits INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS limits_expiry ON limits(expires);
